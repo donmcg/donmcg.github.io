@@ -14,7 +14,7 @@ binder:
 {% include mathjax.html %}
 
 {% capture image-dir %}
-  {{site.url}}/assets/mini/project/su.piston.position/guideKey/series-8/thumbs.tmp/
+  {{site.url}}/assets/mini/project/su.piston.position/guideKey/series-8/
 {% endcapture %}
 {% comment %}
   {{site.url}}/assets/mini/project/su.piston.position/guideKey/series-8/
