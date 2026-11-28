@@ -2,7 +2,7 @@
 layout: page
 title: Calibration fixture 8.4 drawings
 tip: drawings of calib_8.4
-date:   2026-06-09 01:00:00 -0700
+date:   2026-11-28 01:00:00 -0700
 binder:
   tome:  project  # a single word common to all levels in the work 
   level: page # identifies presentation level of this file.
@@ -148,6 +148,7 @@ flex sheet.
            caption='Calib_8.4 fixture without overlay plate'
 %}
 
+{% comment %}
 <br>
 ### Calib.7.2 fixture assembly
 
@@ -198,6 +199,7 @@ at 1-mil increments.  The total travel is 1/2-inches.  This travel is
 less than that of the piston itself, but is more than adequate for 
 development of the system.  Adjustment of the micrometer is quite smooth
 and satisfying.
+{% endcomment %}
 
 {% comment %}
 {% assign image = site.url | append: "/assets/mini/project/su.piston.position/calibFixture/series-7/" %}
