@@ -91,7 +91,10 @@ title: Blog
 			  <span class="date">{{ post.date | date: "%d %b %Y" }}</span>
 				-
 				<span class="author">
+<!--
 					<a href="{{ post.url }}" title="{{ post.tip }}">{{ post.title }}</a>
+-->
+					<a href="{{ post.url }}" title="{{ post.title }}">{{ post.tip }}</a>
         </span>
 	  </h3>
   </li>
