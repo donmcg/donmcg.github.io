@@ -8,5 +8,8 @@ Gemfile.lock
 # trash is a place to put stuff that could be deleted
 **/trash
 
+# tmp is a place to put stuff that should not be published
+**/tmp
+
 # xxx.tmp is a place to put stuff that could be used later
 *.tmp/
