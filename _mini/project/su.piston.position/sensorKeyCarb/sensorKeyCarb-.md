@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Sensor - Key - Carb assembly
+title: Sensor - Key - Carb Assembly
 tip: assembly procedures for su position sensors and guide keys into carburettor
 date:   2026-12-15 01:00:00 -0700
 binder:
@@ -22,10 +22,10 @@ Last update {{ page.date | date: "%d %b %Y" }}.
 ## Procedure: [Series 8 Stay and Carrier Assembly]({{ site.url | append: "/mini/project/su.piston.position/sensorKeyCarb/series-8-stayCarrier-blog.html" }})
 
 ---
-## Procedure: [Series 8 Sensor and Key Assembly]({{ site.url | append: "/mini/project/su.piston.position/sensorKeyCarb/series-8-sensorKey-blog.html" }})
+## Procedure: [Series 8 PPSensor: Sensor and Key Assembly]({{ site.url | append: "/mini/project/su.piston.position/sensorKeyCarb/series-8-sensorKey-blog.html" }})
 
 ---
-## Procedure: [Series 8 Carburettor Assembly]({{ site.url | append: "/mini/project/su.piston.position/sensorKeyCarb/series-8-sensorKeyCarb-blog.html" }})
+## Procedure: [Series 8 Installing PPSensor into Carburettor]({{ site.url | append: "/mini/project/su.piston.position/sensorKeyCarb/series-8-sensorKeyCarb-blog.html" }})
 
 ---
 <br>

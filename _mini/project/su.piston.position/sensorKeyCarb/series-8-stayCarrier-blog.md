@@ -20,7 +20,8 @@ binder:
 
 ## Series 8 Assembly of Stay and Carrier PCB
 
-The Stay and Carrier PCBs are bonded together with epoxy. Captive nuts are added.
+The Stay and Carrier PCBs are bonded together with epoxy.
+Captive threaded inserts are added.
 The connector and sensor are soldered in place. The assembly is bonded to the
 flange of the carburettor with epoxy.
 
