@@ -13,3 +13,6 @@ Gemfile.lock
 
 # xxx.tmp is a place to put stuff that could be used later
 *.tmp/
+
+# xxx.tmp is a file suffix or place to put stuff that could be used later
+*.tmp
