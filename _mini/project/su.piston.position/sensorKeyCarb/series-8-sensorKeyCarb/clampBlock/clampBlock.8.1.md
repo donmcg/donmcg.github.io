@@ -112,6 +112,34 @@ With the above coordinates a KiCad model could be produced:
            caption='Clamp Block for PPSensor Positioned on Carburettor'
 %}
 
+## Verification
+
+Measurements, in inches, of distance between mounting holes of three
+carburettor bodies compared with model:
+
+| __BODY__ | __Left-Right__ | __Left-Back__ | __Back-Right__ |
+| -------- |:--------------:|:-------------:| ------------:|
+clampBlock.3 model | 2.643 | 2.7151 | 3.2684 
+HIF6-body | 2.72 | 2.68 | 3.23
+HIF6-proto | 2.73 | 2.68 | 3.23
+HIF44 | 2.73 | 2.68 | 3.23
+
+It is seen that the three physical bodies are all the same dimensions.
+The model has some (minor) errors which can be corrected in a future 
+iteration.
+
+One clampBlock will be sufficient for both HIF6 and HIF44 bodies.
+
+Also, it was noted that the screws securing the bell to the body are
+also interchangable between HIF6 and HIF44.  This is a surprising
+result leading to wonder just what is the specification for these screws?
+
+__What was unexpected, at this point, is that it is now seen that the
+vent tube used for routing the PPSensor-8 from key to carrier, is closed
+on the HIF44 and cannot be used without modifying the carburettor.  This
+is unacceptable and makes PPSensor series-8 obsolete.  And with that, 
+this Clamp Block is also obsolete.__
+
 
 
 {% comment %}
