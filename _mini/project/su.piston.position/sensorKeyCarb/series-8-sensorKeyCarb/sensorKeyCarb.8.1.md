@@ -2,7 +2,7 @@
 layout: default
 title: Proposal Rev.1 - Installation of PPSensor and Target into carburettor
 tip: assembly of series 8 components into carburettor, rev 1
-date:   2026-12-22 01:00:00 -0700
+date:   2026-12-28 01:30:00 -0700
 binder:
   tome:  project  # a single word common to all levels in the work 
   level: blog # identifies presentation level of this file.
@@ -32,6 +32,10 @@ This content appears when the value matches.
 
 Last update {{ page.date | date: "%d %b %Y" }}.
 
+<br>
+# Work on this procedure suspended due to realization that series-8 sensor is not drop-in compatible with the HIF44 vent tube.
+
+<br>
 Series 8 Carburettor Installation Revision 1:
 
 Instructions for installing series 8 components in carburettor.
@@ -235,7 +239,12 @@ threadlocker compound such as Permatex Purple 24024.
    in gasoline and so is not appropriate for installation in a vehicle.
    The instructions that follow are a proposal for an alternative adhesive.
    ```
+
    <br>
+   The [Clamp Block]({{ site.url | append: "/mini/project/su.piston.position/sensorKeyCarb/series-8-sensorKeyCarb/clampBlock/clampBlock.8.1.html" }}) 
+   is used in this step to hold the PPSensor in place where the
+   adhesive bonds to the carburettor body.
+
    * Apply a drop of adhesive to the top of the guide key screw
      and the facing area of the ppsensor flex material
      (opposite "SN3" in the image).
@@ -244,6 +253,7 @@ threadlocker compound such as Permatex Purple 24024.
    * Clamp in place for 24 hours
    <br>
    <br>
+These images show the PPSensor being held in position using kapton tape:
 ![]({{image-dir}}key_folded-comp.png)
 ![]({{image-dir}}key_vent-comp.png)
 
